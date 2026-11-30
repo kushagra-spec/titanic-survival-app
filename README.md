@@ -2,7 +2,7 @@
 
 Interactive Streamlit app that wraps the Project 04 decision-tree classifier. Choose ticket class, sex, age and fare; the app returns a live survival probability from a saved `model.joblib`.
 
-**Live app:** pending Streamlit Community Cloud deployment. Deploy with this prefilled link after signing in: https://share.streamlit.io/deploy?repository=kushagra-spec/titanic-survival-app&branch=main&mainModule=app.py
+**Live app:** https://kushagra-spec-titanic-survival-app-app-vgbh4y.streamlit.app/
 
 **GitHub repo:** https://github.com/kushagra-spec/titanic-survival-app
 
